@@ -249,4 +249,4 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE).
 
 ## Demo Video
 
-The recoding of the demo video results in a blnk screen in the recording. i couldnt fix the issue in time in my pc. I have provided a detailde documentation of all features please refer to it.
+The recoding of the demo video results in a blnk screen in the recording. i couldnt fix the issue in time in my pc. I have provided a detailed documentation of all features please refer to it.
